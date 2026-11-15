@@ -41,6 +41,7 @@
 
 const CERTS = [
   {
+    // ITBox
     type: "course",
     issuer: "itbox",
     icon: "ph-lock-key",
@@ -76,6 +77,8 @@ const CERTS = [
     verify:
       "https://itbox.id/certificate-verifier/13EF9F429-13F18011D-12D455369",
   },
+
+  // HackerRoom
   {
     type: "webinar",
     issuer: "hackerroom",
@@ -87,6 +90,8 @@ const CERTS = [
     view: "assets/certificates/HackerRoom/HKR-WBNR-10_OKT-2026.webp",
     // belum ada halaman verifikasi resmi → tanpa [ Verify ]
   },
+
+  // Merdeka Siber
   {
     type: "webinar",
     issuer: "merdeka-siber",
@@ -109,5 +114,17 @@ const CERTS = [
     certId: "MS-WBNR1102-2026-212",
     view: "assets/certificates/Merdeka-Siber/MS-WBNR1002-2026-078.webp",
     verify: "https://merdekasiber.com/certificate/MS-WBNR1102-2026-212",
+  },
+  {
+    type: "webinar",
+    issuer: "merdeka-siber",
+    icon: "ph ph-robot",
+    title:
+      "Shaing Session : Building an AI-Powered Pentesting Assistant with Artex",
+    desc: "Certificate of Appreciation atas partisipasi sebagai peserta sharing session Membangun Asisten Pentesting Berbasis AI dengan Artex",
+    date: "15 Nov 2026",
+    certId: "MS-WBNR1103-2026-083",
+    view: "assets/certificates/Merdeka-Siber/MS-WBNR1103-2026-083.webp",
+    verify: "https://merdekasiber.com/certificate/MS-WBNR1103-2026-083",
   },
 ];
