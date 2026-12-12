@@ -137,7 +137,7 @@ const CERTS = [
     desc: "Has successfully completed the TRAINING CYBER SECURITY Fundamental.",
     date: "2026", // *Catatan: Tanggal tidak tertera di gambar, silakan sesuaikan jika ada
     certId: "CC411127",
-    view: "assets/certificates/Lauwba/LTI_CyberSecurity-Fundamental.webp",
+    view: "assets/certificates/Lauwba/TrainingPentester.webp",
     verify: "https://sertifikat.lauwba.com/certificate/CC411127",
   },
   {
@@ -148,7 +148,7 @@ const CERTS = [
     desc: "Served as an IT Trainer at PT. Lauwba Techno Indonesia for 4 months, with a performance rating of: Good.",
     date: "01 December 2026",
     certId: "T04152",
-    view: "assets/certificates/Lauwba/LTI_IT-Trainer.webp",
+    view: "assets/certificates/Lauwba/TrainerPentester.webp",
     verify: "https://sertifikat.lauwba.com/certificate/T04152",
   },
 ];
