@@ -42,12 +42,14 @@
     itbox: "ITBox",
     hackerroom: "HackerRoom",
     "merdeka-siber": "Merdeka Siber",
+    lauwba: "Lauwba Techno",
   };
 
   // Label tipe sertifikat utk tombol filter (key = nilai data-type)
   const TYPE_LABELS = {
     course: "Course",
     webinar: "Webinar",
+    intership : "Intership"
   };
 
   const REDUCED_MOTION = window.matchMedia(

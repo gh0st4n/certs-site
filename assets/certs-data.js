@@ -127,4 +127,28 @@ const CERTS = [
     view: "assets/certificates/Merdeka-Siber/MS-WBNR1103-2026-083.webp",
     verify: "https://merdekasiber.com/certificate/MS-WBNR1103-2026-083",
   },
+
+  // PT. Lauwba Techno Indonesia (LTI)
+  {
+    type: "course",
+    issuer: "lauwba",
+    icon: "ph-shield-check",
+    title: "Training Cyber Security Fundamental",
+    desc: "Has successfully completed the TRAINING CYBER SECURITY Fundamental.",
+    date: "2026", // *Catatan: Tanggal tidak tertera di gambar, silakan sesuaikan jika ada
+    certId: "CC411127",
+    view: "assets/certificates/Lauwba/LTI_CyberSecurity-Fundamental.webp",
+    verify: "https://sertifikat.lauwba.com/certificate/CC411127",
+  },
+  {
+    type: "intership", // Menggunakan tipe baru sesuai instruksi Anda
+    issuer: "lauwba",
+    icon: "ph-presentation",
+    title: "IT Trainer",
+    desc: "Served as an IT Trainer at PT. Lauwba Techno Indonesia for 4 months, with a performance rating of: Good.",
+    date: "01 December 2026",
+    certId: "T04152",
+    view: "assets/certificates/Lauwba/LTI_IT-Trainer.webp",
+    verify: "https://sertifikat.lauwba.com/certificate/T04152",
+  },
 ];
